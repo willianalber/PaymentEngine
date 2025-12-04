@@ -1,0 +1,37 @@
+# Auto detect text files and perform LF normalization
+* text=auto
+
+# Source code files
+*.cs text diff=csharp
+*.csproj text merge=union
+*.sln text merge=union eol=crlf
+*.json text
+*.md text
+*.txt text
+*.xml text
+
+# Configuration files
+*.config text
+appsettings.json text
+appsettings.Development.json text
+
+# Scripts
+*.sh text eol=lf
+*.ps1 text eol=crlf
+*.bat text eol=crlf
+
+# Binary files
+*.dll binary
+*.exe binary
+*.pdb binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+
+# Database files
+*.mdf binary
+*.ldf binary
+*.ndf binary
+
